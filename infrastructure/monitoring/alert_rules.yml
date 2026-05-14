@@ -1,0 +1,50 @@
+groups:
+  - name: arrow.critical
+    rules:
+      - alert: IndexerLagHigh
+        expr: arrow_indexer_lag_seconds > 30
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Indexer lag exceeds 30s — users seeing stale data"
+
+      - alert: KafkaConsumerLagHigh
+        expr: kafka_consumer_group_lag > 10000
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Kafka consumer group falling behind"
+
+      - alert: APIErrorRateHigh
+        expr: rate(arrow_api_errors_total[5m]) / rate(arrow_api_requests_total[5m]) > 0.01
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "API error rate exceeded 1%"
+
+      - alert: CacheHitRateLow
+        expr: arrow_cache_hit_ratio < 0.80
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Cache hit ratio dropped below 80%"
+
+      - alert: AlertDeliveryFailures
+        expr: rate(arrow_alert_delivery_failures_total[5m]) > 0.1
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Alert delivery failure rate above threshold"
+
+      - alert: DatabaseConnectionsExhausted
+        expr: arrow_db_pool_available == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Database connection pool exhausted"

@@ -1,0 +1,13 @@
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/lib/cmake/RdKafka/RdKafkaConfig.cmake
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/lib/cmake/RdKafka/RdKafkaConfigVersion.cmake
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/lib/cmake/RdKafka/FindLZ4.cmake
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/lib/cmake/RdKafka/RdKafkaTargets.cmake
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/lib/cmake/RdKafka/RdKafkaTargets-debug.cmake
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/share/licenses/librdkafka/LICENSES.txt
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/lib/pkgconfig/rdkafka-static.pc
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/lib/librdkafka.a
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/include/librdkafka/rdkafka.h
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/include/librdkafka/rdkafka_mock.h
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/lib/pkgconfig/rdkafka++-static.pc
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/lib/librdkafka++.a
+/Users/oliviaimmanuel/arrow/target/debug/build/rdkafka-sys-a001cd4f6df304e3/out/include/librdkafka/rdkafkacpp.h
